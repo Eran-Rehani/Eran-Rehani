@@ -41,6 +41,7 @@ Third-year B.Sc. Physics student. I write simulations from first principles — 
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [Barnes–Hut N-body Solver](https://github.com/Eran-Rehani/nbody-solver) | Octree gravity solver with adaptive RK4; validated against direct O(N²) forces and analytic binary orbits; energy/virial diagnostics and King fits | Python · NumPy · SciPy · Numba |
 | [2D Ising Model — Monte Carlo](https://github.com/Eran-Rehani/2D-Ising-Model-Monte-Carlo) | Heat-bath (Glauber) dynamics with Numba JIT; recovers the Onsager critical temperature and the exponents β, γ, ν by finite-size scaling | Python · Numba |
 | [Hard-Disk Gas — Molecular Dynamics](https://github.com/Eran-Rehani/Hard-Disk-Gas-Molecular-Dynamics) | Exact event-driven MD for a 2D hard-disk gas; verifies Maxwell–Boltzmann and g(r) | Python · NumPy |
 | [Numerical Schrödinger Solver](https://github.com/Eran-Rehani/Numerical-Schrodinger-Solver) | Finite differences and Numerov O(h⁴); convergence against the analytic hydrogen spectrum, Coulomb corrections, SCF for multi-electron atoms | Python · SciPy |
