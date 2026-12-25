@@ -4,7 +4,7 @@
 
 **Computational Physics · Hebrew University of Jerusalem**
 
-Third-year B.Sc. Physics student. I write simulations from first principles — Monte Carlo, molecular dynamics, numerical quantum mechanics — analyse the output in Python, and report the results in LaTeX.
+B.Sc. Physics student. I write simulations from first principles — Monte Carlo, molecular dynamics, numerical quantum mechanics — analyse the output in Python, and report the results in LaTeX.
 
 [![Email](https://img.shields.io/badge/email-eran.rehani@mail.huji.ac.il-blue?style=flat&logo=gmail&logoColor=white)](mailto:eran.rehani@mail.huji.ac.il)
 [![CV](https://img.shields.io/badge/CV-PDF-red?style=flat&logo=adobeacrobatreader&logoColor=white)](https://github.com/Eran-Rehani/cv/blob/main/CV_EN.pdf)
